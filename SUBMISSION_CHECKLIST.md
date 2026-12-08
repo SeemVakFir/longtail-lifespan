@@ -35,7 +35,7 @@ Ready-to-paste form texts (from README, verified against the project):
 
 | Requirement | Status | Notes |
 | --- | --- | --- |
-| Public GitHub repo | TODO-SEM | Not created yet — Sem creates it with the main agent, then the real URL goes into the form and README. |
+| Public GitHub repo | DONE | https://github.com/SeemVakFir/longtail-lifespan — public, 29 files, created 8 Dec 2026, HEAD 63b5ef4 verified. |
 | Demo video ≤ 3 minutes, public link | DONE | https://youtu.be/EHP48jjIopE — uploaded by Sem to YouTube 8 Dec 2026, verified publicly accessible (title and description checked), video built by Arum from the project's real computed output (2:06). |
 | Live/demo link | DONE | `outputs/dashboard.html` in the repo (static dashboard, acceptable demo link for a read product); repo link also acceptable. |
 | README — Setup section + `.env.example` | DONE | Setup section in README.md; `.env.example` in project root with placeholder only. |
