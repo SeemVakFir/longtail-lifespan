@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Long Tail Lifespan — Solana Launchpad Survival Study</title>
+<style>
+body{font-family:system-ui,-apple-system,sans-serif;max-width:900px;margin:0 auto;padding:2rem 1.2rem;color:#14213d;background:#f7f8fa}
+h1{font-size:2.4rem;margin-bottom:.2rem}
+.sub{font-size:1.15rem;color:#444;margin-top:0}
+.sample{background:#eef2ff;border:1px solid #c7d2fe;border-radius:8px;padding:.6rem .9rem;font-size:.95rem}
+.card{background:#fff;border:1px solid #dde1e8;border-radius:12px;padding:1.2rem 1.4rem;margin:1.4rem 0;box-shadow:0 1px 3px rgba(0,0,0,.05)}
+.card h2{margin-top:0;font-size:1.5rem}
+.created{color:#666;font-size:.9rem;margin-top:-.4rem}
+.big{font-size:3.4rem;font-weight:800;color:#166534;margin:.4rem 0}
+.biglabel{font-size:1.4rem;font-weight:600;color:#14213d}
+.stack{display:flex;height:26px;border-radius:6px;overflow:hidden;background:#e5e7eb;margin:.6rem 0}
+.seg.alive{background:#22c55e}.seg.dormant{background:#facc15}.seg.dead{background:#ef4444}.seg.unknown{background:#9ca3af}
+.legend{font-size:.95rem;color:#333}
+.dot{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:4px}
+.dot.alive{background:#22c55e}.dot.dormant{background:#facc15}.dot.dead{background:#ef4444}.dot.unknown{background:#9ca3af}
+table{border-collapse:collapse;width:100%}
+td,th{border-bottom:1px solid #e5e7eb;padding:.4rem .6rem;text-align:left}
+td.dex{font-weight:600}
+td.pct{width:45%}
+.bar{position:relative;background:#eef0f3;border-radius:5px;height:22px;min-width:170px}
+.bar .fill{background:#22c55e;height:100%;border-radius:5px}
+.bar span{position:absolute;left:8px;top:2px;font-weight:700;font-size:.9rem;color:#14213d}
+.caveats{background:#fff7ed;border:1px solid #fed7aa;border-radius:8px;padding:.8rem 1rem;font-size:.95rem}
+footer{color:#555;font-size:.95rem;margin-top:1.6rem}
+</style></head><body>
+<h1>Long Tail Lifespan</h1>
+<p class="sub">Solana Launchpad Survival Study — how many new DEX pools are still alive a week later? A month later?</p>
+<p class="sample">Sample: megafilter pages 1–5 per cohort (100 pools each, API default order, deduplicated by pool address), pulled 8 Dec 2026. "Alive" = reserve &ge; $5,000 <em>and</em> traded in the last 24h, from the same CoinGecko megafilter response that selected each cohort.</p>
+<section class="card">
+<h2>Cohort ~7 days old</h2>
+<p class="created">Pools created 2026-11-30T05:08:42Z → 2026-12-02T04:12:35Z (UTC)</p>
+<p class="big">56.0% <span class="biglabel">still alive</span></p>
+<div class='stack'><div class='seg alive' style='width:56.0%'></div><div class='seg dead' style='width:44.0%'></div></div>
+<p class="legend"><span class="dot alive"></span>Alive 56 &nbsp;
+<span class="dot dormant"></span>Dormant 0 &nbsp;
+<span class="dot dead"></span>Dead 44 &nbsp;
+<span class="dot unknown"></span>Unknown 0</p>
+<p>56 of 100 pools still hold &ge; $5,000 reserve and traded in the last 24h.
+Median current reserve: <strong>$7,956.01</strong>.
+Base token is a pump.fun launch token in 49 of 100 pools.</p>
+<h3>Survival by DEX</h3>
+<table><tr><th>DEX</th><th>Pools</th><th>Alive</th><th>Alive %</th></tr><tr><td class='dex'>pumpswap</td><td>45</td><td>28</td><td class='pct'><div class='bar'><div class='fill' style='width:62.2%'></div><span>62.2%</span></div></td></tr><tr><td class='dex'>pump-fun</td><td>15</td><td>0</td><td class='pct'><div class='bar'><div class='fill' style='width:0.0%'></div><span>0.0%</span></div></td></tr><tr><td class='dex'>raydium-clmm</td><td>13</td><td>13</td><td class='pct'><div class='bar'><div class='fill' style='width:100.0%'></div><span>100.0%</span></div></td></tr><tr><td class='dex'>meteora</td><td>12</td><td>7</td><td class='pct'><div class='bar'><div class='fill' style='width:58.3%'></div><span>58.3%</span></div></td></tr><tr><td class='dex'>raydium</td><td>6</td><td>4</td><td class='pct'><div class='bar'><div class='fill' style='width:66.7%'></div><span>66.7%</span></div></td></tr><tr><td class='dex'>orca</td><td>3</td><td>1</td><td class='pct'><div class='bar'><div class='fill' style='width:33.3%'></div><span>33.3%</span></div></td></tr><tr><td class='dex'>meteora-dlmm-pro</td><td>3</td><td>0</td><td class='pct'><div class='bar'><div class='fill' style='width:0.0%'></div><span>0.0%</span></div></td></tr><tr><td class='dex'>meteora-damm-v2</td><td>3</td><td>3</td><td class='pct'><div class='bar'><div class='fill' style='width:100.0%'></div><span>100.0%</span></div></td></tr></table>
+</section><section class="card">
+<h2>Cohort ~30 days old</h2>
+<p class="created">Pools created 2026-11-07T04:26:22Z → 2026-11-09T04:12:18Z (UTC)</p>
+<p class="big">29.0% <span class="biglabel">still alive</span></p>
+<div class='stack'><div class='seg alive' style='width:29.0%'></div><div class='seg dormant' style='width:2.0%'></div><div class='seg dead' style='width:53.0%'></div><div class='seg unknown' style='width:16.0%'></div></div>
+<p class="legend"><span class="dot alive"></span>Alive 29 &nbsp;
+<span class="dot dormant"></span>Dormant 2 &nbsp;
+<span class="dot dead"></span>Dead 53 &nbsp;
+<span class="dot unknown"></span>Unknown 16</p>
+<p>29 of 100 pools still hold &ge; $5,000 reserve and traded in the last 24h.
+Median current reserve: <strong>$2,868.52</strong>.
+Base token is a pump.fun launch token in 43 of 100 pools.</p>
+<h3>Survival by DEX</h3>
+<table><tr><th>DEX</th><th>Pools</th><th>Alive</th><th>Alive %</th></tr><tr><td class='dex'>pumpswap</td><td>28</td><td>8</td><td class='pct'><div class='bar'><div class='fill' style='width:28.6%'></div><span>28.6%</span></div></td></tr><tr><td class='dex'>manifest</td><td>16</td><td>0</td><td class='pct'><div class='bar'><div class='fill' style='width:0.0%'></div><span>0.0%</span></div></td></tr><tr><td class='dex'>meteora-damm-v2</td><td>14</td><td>2</td><td class='pct'><div class='bar'><div class='fill' style='width:14.3%'></div><span>14.3%</span></div></td></tr><tr><td class='dex'>raydium-clmm</td><td>13</td><td>11</td><td class='pct'><div class='bar'><div class='fill' style='width:84.6%'></div><span>84.6%</span></div></td></tr><tr><td class='dex'>raydium</td><td>12</td><td>7</td><td class='pct'><div class='bar'><div class='fill' style='width:58.3%'></div><span>58.3%</span></div></td></tr><tr><td class='dex'>pump-fun</td><td>8</td><td>0</td><td class='pct'><div class='bar'><div class='fill' style='width:0.0%'></div><span>0.0%</span></div></td></tr><tr><td class='dex'>orca</td><td>4</td><td>1</td><td class='pct'><div class='bar'><div class='fill' style='width:25.0%'></div><span>25.0%</span></div></td></tr><tr><td class='dex'>meteora</td><td>2</td><td>0</td><td class='pct'><div class='bar'><div class='fill' style='width:0.0%'></div><span>0.0%</span></div></td></tr><tr><td class='dex'>bags-fm</td><td>2</td><td>0</td><td class='pct'><div class='bar'><div class='fill' style='width:0.0%'></div><span>0.0%</span></div></td></tr><tr><td class='dex'>meteora-dbc</td><td>1</td><td>0</td><td class='pct'><div class='bar'><div class='fill' style='width:0.0%'></div><span>0.0%</span></div></td></tr></table>
+</section>
+<div class="caveats"><strong>How to read this:</strong> megafilter only returns pools still present in CoinGecko's index, so these survival rates are an <strong>upper bound</strong> for the full population. Pools whose API response lacks reserve/volume are counted as "unknown", never guessed. Reserve and volume are point-in-time values at pull time.</div>
+<footer><p>Data: CoinGecko API (Onchain megafilter, Solana network).</p><p>Project: Long Tail Lifespan — CoinGecko Long Tail hackathon (Superteam Earn), Analytics, Data &amp; Media track.</p></footer>
+</body></html>

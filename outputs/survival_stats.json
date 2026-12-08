@@ -1,0 +1,120 @@
+{
+  "7d": {
+    "n": 100,
+    "alive": 56,
+    "dormant": 0,
+    "dead": 44,
+    "unknown": 0,
+    "alive_pct": 56.0,
+    "median_reserve_usd": 7956.01,
+    "pump_token_pools": 49,
+    "created_min": "2026-11-30T05:08:42Z",
+    "created_max": "2026-12-02T04:12:35Z",
+    "by_dex": {
+      "pumpswap": {
+        "n": 45,
+        "alive": 28,
+        "alive_pct": 62.2
+      },
+      "pump-fun": {
+        "n": 15,
+        "alive": 0,
+        "alive_pct": 0.0
+      },
+      "raydium-clmm": {
+        "n": 13,
+        "alive": 13,
+        "alive_pct": 100.0
+      },
+      "meteora": {
+        "n": 12,
+        "alive": 7,
+        "alive_pct": 58.3
+      },
+      "raydium": {
+        "n": 6,
+        "alive": 4,
+        "alive_pct": 66.7
+      },
+      "orca": {
+        "n": 3,
+        "alive": 1,
+        "alive_pct": 33.3
+      },
+      "meteora-dlmm-pro": {
+        "n": 3,
+        "alive": 0,
+        "alive_pct": 0.0
+      },
+      "meteora-damm-v2": {
+        "n": 3,
+        "alive": 3,
+        "alive_pct": 100.0
+      }
+    }
+  },
+  "30d": {
+    "n": 100,
+    "alive": 29,
+    "dormant": 2,
+    "dead": 53,
+    "unknown": 16,
+    "alive_pct": 29.0,
+    "median_reserve_usd": 2868.52,
+    "pump_token_pools": 43,
+    "created_min": "2026-11-07T04:26:22Z",
+    "created_max": "2026-11-09T04:12:18Z",
+    "by_dex": {
+      "pumpswap": {
+        "n": 28,
+        "alive": 8,
+        "alive_pct": 28.6
+      },
+      "manifest": {
+        "n": 16,
+        "alive": 0,
+        "alive_pct": 0.0
+      },
+      "meteora-damm-v2": {
+        "n": 14,
+        "alive": 2,
+        "alive_pct": 14.3
+      },
+      "raydium-clmm": {
+        "n": 13,
+        "alive": 11,
+        "alive_pct": 84.6
+      },
+      "raydium": {
+        "n": 12,
+        "alive": 7,
+        "alive_pct": 58.3
+      },
+      "pump-fun": {
+        "n": 8,
+        "alive": 0,
+        "alive_pct": 0.0
+      },
+      "orca": {
+        "n": 4,
+        "alive": 1,
+        "alive_pct": 25.0
+      },
+      "meteora": {
+        "n": 2,
+        "alive": 0,
+        "alive_pct": 0.0
+      },
+      "bags-fm": {
+        "n": 2,
+        "alive": 0,
+        "alive_pct": 0.0
+      },
+      "meteora-dbc": {
+        "n": 1,
+        "alive": 0,
+        "alive_pct": 0.0
+      }
+    }
+  }
+}
